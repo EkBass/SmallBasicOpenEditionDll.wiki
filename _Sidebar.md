@@ -5,3 +5,5 @@
 [Desktop](class-desktop)
 
 [File](class-file)
+
+[Math](class-math)
