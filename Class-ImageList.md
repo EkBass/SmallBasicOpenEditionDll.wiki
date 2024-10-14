@@ -4,6 +4,9 @@ ImageList class provides methods to load, store, and retrieving images from loca
 ## Example codes:
 * [C#](#example-code-in-c)
 
+## See also:
+* [Class Shapes](class-shapes)
+
 ***
 
 ## Methods:
