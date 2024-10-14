@@ -17,4 +17,6 @@
 * [Shapes](class-shapes)
 
 
-**Links:**
+**Other:**
+
+[Links](other-links)
