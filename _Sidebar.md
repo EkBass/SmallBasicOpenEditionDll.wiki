@@ -19,4 +19,4 @@
 
 **Other:**
 
-[Links](other-links)
+* [Links](other-links)
