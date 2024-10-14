@@ -60,7 +60,7 @@ The Clock class provides access to the system's date and time, offering properti
 ***
 
 * `Clock.ElapsedMilliseconds`
-* Gets the number of milliseconds that have elapsed since 1900.
+* Gets the number of milliseconds that have elapsed since 2024.
 
 ***
 
