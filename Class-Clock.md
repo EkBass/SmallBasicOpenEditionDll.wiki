@@ -1,4 +1,3 @@
-# Class Clock
 ## Description:
 The Clock class provides access to the system's date and time, offering properties to retrieve current time, date, and related information in different formats. It uses the system clock to return values since January 1, 1900.
 
