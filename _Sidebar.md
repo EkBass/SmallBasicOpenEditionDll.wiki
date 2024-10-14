@@ -12,4 +12,6 @@
 
 * [Mouse](class-mouse)
 
+* [Network](class-network)
+
 * [Shapes](class-shapes)
