@@ -11,3 +11,5 @@
 * [Math](class-math)
 
 * [Mouse](class-mouse)
+
+* [Shapes](class-shapes)
