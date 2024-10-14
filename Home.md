@@ -16,6 +16,10 @@ When compiled, **SmallBasicOpenEditionDll.dll** includes all its dependencies, m
 
 Once I finish fixing the remaining minor bugs and improve the documentation, I will release the compiled version of the library. Until then, you can download the source code from here as a Visual Studio project. If you download it, make sure to check the paths in the `.csproj` file to ensure that the necessary files are correctly referenced on your machine.
 
+_- Krisu_
+
+string.join("krisu", ".virtanen", "@gmai", "l.com")
+
 ## Project details:
 
 `Project Sdk="Microsoft.NET.Sdk"`
