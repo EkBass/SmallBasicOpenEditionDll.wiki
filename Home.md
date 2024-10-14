@@ -17,19 +17,16 @@ When compiled, **SmallBasicOpenEditionDll.dll** includes all its dependencies, m
 Once I finish fixing the remaining minor bugs and improve the documentation, I will release the compiled version of the library. Until then, you can download the source code from here as a Visual Studio project. If you download it, make sure to check the paths in the `.csproj` file to ensure that the necessary files are correctly referenced on your machine.
 
 ## Project details:
-<Project Sdk="Microsoft.NET.Sdk">
-<TargetFramework>net8.0-windows8.0</TargetFramework>
-<OutputType>Library</OutputType>
-<UseWPF>true</UseWPF>
-<UseWindowsForms>true</UseWindowsForms>
-<LangVersion>12.0</LangVersion>
-<PublishSingleFile>true</PublishSingleFile>
-<SelfContained>false</SelfContained>
-<IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
-<TrimUnusedDependencies>true</TrimUnusedDependencies>
-<SupportedOSPlatformVersion>8.0</SupportedOSPlatformVersion>
-<Nullable>enable</Nullable>
-<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-</Project>
 
-
+`Project Sdk="Microsoft.NET.Sdk"`
+`TargetFramework=net8.0-windows8.0<`
+`OutputType=Library`
+`UseWPF=true`
+`UseWindowsForms=true`
+`LangVersion=12.0`
+`PublishSingleFile=true`
+`SelfContained=false`
+`IncludeAllContentForSelfExtract=true`
+`TrimUnusedDependencies=true`
+`SupportedOSPlatformVersion=8.0`
+`Nullable=enable`
