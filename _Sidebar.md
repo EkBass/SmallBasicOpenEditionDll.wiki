@@ -1,6 +1,6 @@
 **Classes:**
 
-[Clock](class_clock)
+[Clock](class-clock)
 
 [Desktop](class-desktop)
 
