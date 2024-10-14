@@ -13,7 +13,7 @@ File class provides a set of methods for performing common file and directory op
 
 ***
 
-* `File.WriteContents("filepath", "contents")`
+* `File.WriteContents(filepath, contents)`
 * Writes the specified contents to a file, overwriting the file if it exists.
 * True if the operation succeeds, otherwise false.
 
