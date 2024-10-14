@@ -6,4 +6,6 @@
 
 [File](class-file)
 
+[ImageList](class-imagelist)
+
 [Math](class-math)
