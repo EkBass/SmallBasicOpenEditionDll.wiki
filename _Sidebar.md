@@ -1,11 +1,13 @@
 **Classes:**
 
-[Clock](class-clock)
+* [Clock](class-clock)
 
-[Desktop](class-desktop)
+* [Desktop](class-desktop)
 
-[File](class-file)
+* [File](class-file)
 
-[ImageList](class-imagelist)
+* [ImageList](class-imagelist)
 
-[Math](class-math)
+* [Math](class-math)
+
+* [Mouse](class-math)
