@@ -2,7 +2,7 @@
 ## Description:
 The Clock class provides access to the system's date and time, offering properties to retrieve current time, date, and related information in different formats. It uses the system clock to return values since January 1, 1900.
 
-[Example codes](#example-codes)
+[Example codes](#example-codes-in-c)
 
 * `Clock.Time`
 * Gets the current system time.
@@ -39,7 +39,7 @@ The Clock class provides access to the system's date and time, offering properti
 
 [Top](#description)
 
-## Example codes:
+## Example codes in C#:
 ```csharp
 // Create an alias for the SmallBasicOpenEditionDll namespace
 using SB = SmallBasicOpenEditionDll;
