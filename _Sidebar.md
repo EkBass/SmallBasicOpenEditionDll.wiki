@@ -10,4 +10,4 @@
 
 * [Math](class-math)
 
-* [Mouse](class-math)
+* [Mouse](class-mouse)
