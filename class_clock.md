@@ -2,7 +2,7 @@
 ## Description:
 The Clock class provides access to the system's date and time, offering properties to retrieve current time, date, and related information in different formats. It uses the system clock to return values since January 1, 1900.
 
-[Example codes](example-codes)
+[Example codes](#example-codes)
 
 * `Clock.Time`
 * Gets the current system time.
@@ -37,7 +37,7 @@ The Clock class provides access to the system's date and time, offering properti
 * `Clock.ElapsedMilliseconds`
 * Gets the number of milliseconds that have elapsed since 1900.
 
-[Top](description)
+[Top](#description)
 
 ## Example codes:
 ```csharp
@@ -64,4 +64,4 @@ static class SB_Program
 }
 ```
 
-[Top](description)
+[Top](#description)
