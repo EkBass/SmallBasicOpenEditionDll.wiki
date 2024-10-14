@@ -1,4 +1,3 @@
-# Class Clock
 ## Description:
 The Desktop class enables retrieving the dimensions of the primary screen and allows setting the desktop wallpaper.
 
