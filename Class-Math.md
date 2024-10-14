@@ -121,7 +121,7 @@ Math class provides a collection of math functions and sych that allow users to 
 
 ***
 
-* `Math.DoubleToDecimal(System.Double)`
+* `Math.DoubleToDecimal(number)`
 * Converts a double-precision floating-point number to a decimal.
 
 ***
