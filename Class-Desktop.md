@@ -5,16 +5,24 @@ The Desktop class enables retrieving the dimensions of the primary screen and al
 * [SmallBasicOE](#example-code-in-smallbasicoe)
 * [C#](#example-code-in-c)
 
+***
+
 ## Methods:
 
 * `Desktop.Width`
 * Gets the width of the primary screen (desktop) in pixels.
 
+***
+
 * `Desktop.Height`
 * Gets the height of the primary screen (desktop) in pixels.
 
+***
+
 * `Desktop.SetWallpaper(path_or_url)`
 * Sets the desktop wallpaper to the specified file path or URL..
+
+***
 
 [Top](#description)
 
