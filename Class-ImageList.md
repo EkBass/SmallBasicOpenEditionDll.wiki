@@ -1,0 +1,2 @@
+* ImageList class provides methods to load, store, and retrieving images from local file paths or URLs. 
+ * It maintains an internal dictionary (images) that associates each image with a unique name, allowing efficient access to the stored images.
