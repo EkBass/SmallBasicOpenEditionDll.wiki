@@ -1,57 +1,30 @@
-## Description:
-The Desktop class enables retrieving the dimensions of the primary screen and allows setting the desktop wallpaper.
+# Description:
 
-## Example codes:
-* [SmallBasicOE](#example-code-in-smallbasicoe)
-* [C#](#example-code-in-c)
+The `Desktop` class provides functionality to retrieve the dimensions of the primary screen (desktop) and change the desktop wallpaper. It uses the `SystemParametersInfo` function from the Windows API (`user32.dll`) to update the wallpaper.
 
-***
+It also manages error handling through the `LastError` property, which stores the most recent error message if an operation fails.
 
-## Methods:
+## Properties
 
-* `Desktop.Width`
-* Gets the width of the primary screen (desktop) in pixels.
+### `Desktop.Width`
+- **Description:** Returns the width of the primary screen (desktop) in pixels.
+- **Example:** `1920`
 
-***
+### `Desktop.Height`
+- **Description:** Returns the height of the primary screen (desktop) in pixels.
+- **Example:** `1080`
 
-* `Desktop.Height`
-* Gets the height of the primary screen (desktop) in pixels.
+### `Desktop.LastError`
+- **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
+- **Example:** `"2024-10-16 14:30:00: Failed to set wallpaper. Win32 Error Code: 87 - The parameter is incorrect."`
 
-***
+## Methods
 
-* `Desktop.SetWallpaper(path_or_url)`
-* Sets the desktop wallpaper to the specified file path or URL..
-
-***
-
-[Top](#description)
-
-## Example code in SmallBasicOE:
-```basic
-TextWindow.WriteLine(Desktop.Width)
-TextWindow.WriteLine(Desktop.Height)
-Desktop.SetWallpaper("path_to_image")
-
-```
-[Top](#description)
-
-## Example code in C#:
-```csharp
-// Create an alias for the SmallBasicOpenEditionDll namespace
-using SB = SmallBasicOpenEditionDll;
-
-static class SB_Program
-{
-    static void Main()
-    {
-        dynamic sbUrl = "path_to_new_image";
-
-        SB.TextWindow.WriteLine(SB.Desktop.Width);
-        SB.TextWindow.WriteLine(SB.Desktop.Height);
-        SB.Desktop.SetWallpaper(sbUrl);
-    }
-}
-
-```
+### `Desktop.SetWallpaper`
+- **Description:** Sets the desktop wallpaper to the specified file path or URL.
+- **Parameters:**
+  - `fileOrUrl`: The file path or URL of the image to set as wallpaper.
+- **Returns:** `true` if successful, `false` if an error occurred.
+- **On Error:** If the operation fails, `LastError` will contain the reason.
 
 [Top](#description)
