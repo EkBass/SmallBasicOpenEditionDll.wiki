@@ -1,8 +1,8 @@
 ## Properties
 
-### `Controls.LastError`
+### `Clock.LastError`
 - **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
-- **Example:** `"2024-10-16 14:30:00: Graphics window is not initialized."`
+- **Example:** `"2024-10-16 14:30:00: Example error message"` 
 
 ### `Clock.Time`
 - **Description:** Returns the current system time as a string in `HH:mm:ss` format.
@@ -53,9 +53,5 @@
 - **Description:** Returns the number of milliseconds that have elapsed since January 1, 2024 (UTC).
 - **Example:** `2000000000`
 - **On Error:** Returns -1. See Clock.LastError for mode detailed error message.
-
-### `Clock.LastError`
-- **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
-- **Example:** `"2024-10-16 14:30:00: Example error message"` 
 
 [Top](#clock-class)
