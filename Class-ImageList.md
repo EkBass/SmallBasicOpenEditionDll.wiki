@@ -1,108 +1,37 @@
-## Description:
-ImageList class provides methods to load, store, and retrieving images from local file paths or URLs. It maintains an internal dictionary (images) that associates each image with a unique name, allowing efficient access to the stored images.
+# Description:
 
-## Example codes:
-* [C#](#example-code-in-c)
+The `ImageList` class provides methods to load, store, and retrieve images from local file paths or URLs. It maintains an internal dictionary (`images`) that associates each image with a unique name for efficient access. The class also includes error handling via the `LastError` property, which stores the most recent error message if an operation fails.
 
-## See also:
-* [Class Shapes](class-shapes)
+## Properties
 
-***
+### `ImageList.LastError`
+- **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
+- **Example:** `"2024-10-16 14:30:00: Image with name Image1 not found."`
 
-## Methods:
+## Methods
 
-* `ImageList.LoadImage(fileNameOrUrl)`
-* Loads an image from a file path or a URL.
-* The name of the image, which can be used to reference the loaded image in other methods, or an empty string if the image could not be loaded.
+### `ImageList.LoadImage(fileNameOrUrl)`
+- **Description:** Loads an image from a file path or URL and returns a unique name for the loaded image.
+- **Parameters:**
+  - `fileNameOrUrl`: The file path or URL of the image to load.
+- **Returns:** The name of the image, or an empty string if the image could not be loaded.
 
-***
+### `ImageList.GetWidthOfImage(imageName)`
+- **Description:** Retrieves the width of a stored image.
+- **Parameters:**
+  - `imageName`: The name of the image to retrieve its width.
+- **Returns:** The width of the image in pixels, or `-1` if the image is not found.
 
-* `ImageList.GetWidthOfImage(imageName)`
-* Retrieves the width of the stored image in pixels.
+### `ImageList.GetHeightOfImage(imageName)`
+- **Description:** Retrieves the height of a stored image.
+- **Parameters:**
+  - `imageName`: The name of the image to retrieve its height.
+- **Returns:** The height of the image in pixels, or `-1` if the image is not found.
 
-***
-
-* `ImageList.GetHeightOfImage(imageName)`
-* Retrieves the height of the stored image in pixels.
-
-***
-
-[Top](#description)
-
-## Example code in C#:
-```csharp
-// Create an alias for the SmallBasicOpenEditionDll namespace
-using SB = SmallBasicOpenEditionDll;
-
-namespace SmallBasicOpenEditionDll
-{
-    static class SB_Program
-    {
-        static void Main()
-        {
-            // Load an image from a local file (replace with a valid local path)
-            string localImagePath = "C:\\Users\\ekvir\\Downloads\\newBackground.jpg";
-            string imageName;
-
-            try
-            {
-                Console.WriteLine($"Loading image from file: {localImagePath}");
-                imageName = ImageList.LoadImage(localImagePath);
-                Console.WriteLine($"Image loaded with name: {imageName}");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Error loading image: {ex.Message}");
-                return;
-            }
-
-            // Retrieve image dimensions
-            try
-            {
-                int width = ImageList.GetWidthOfImage(imageName);
-                int height = ImageList.GetHeightOfImage(imageName);
-                Console.WriteLine($"Image '{imageName}' dimensions - Width: {width}, Height: {height}");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Error retrieving image dimensions: {ex.Message}");
-            }
-
-            // Load an image from a URL (replace with a valid URL)
-            string imageUrl = "https://codeforum.org/data/styles/97/styles/codeforum/xenforo/codeforum-logo.png";
-
-            try
-            {
-                Console.WriteLine($"Loading image from URL: {imageUrl}");
-                string urlImageName = ImageList.LoadImage(imageUrl);
-                Console.WriteLine($"Image loaded from URL with name: {urlImageName}");
-
-                // Retrieve dimensions for the image loaded from the URL
-                int urlImageWidth = ImageList.GetWidthOfImage(urlImageName);
-                int urlImageHeight = ImageList.GetHeightOfImage(urlImageName);
-                Console.WriteLine($"Image '{urlImageName}' dimensions - Width: {urlImageWidth}, Height: {urlImageHeight}");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Error loading image from URL: {ex.Message}");
-            }
-
-            Console.WriteLine("All image operations completed.");
-        }
-    }
-}
-```
-
-## Expected output:
-```batch
-Loading image from file: C:\Users\ekvir\Downloads\newBackground.jpg
-Image loaded with name: Image0
-Image 'Image0' dimensions - Width: 1280, Height: 767
-Loading image from URL: https://codeforum.org/data/styles/97/styles/codeforum/xenforo/codeforum-logo.png
-Image loaded from URL with name: Image1
-Image 'Image1' dimensions - Width: 2273, Height: 407
-All image operations completed.
-```
-
+### `ImageList.GetImageByName(imageName)`
+- **Description:** Retrieves the `Image` object by its unique name.
+- **Parameters:**
+  - `imageName`: The name of the image to retrieve.
+- **Returns:** The `Image` object, or `null` if the image is not found.
 
 [Top](#description)
