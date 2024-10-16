@@ -20,7 +20,7 @@ It also manages error handling through the `LastError` property, which stores th
 
 ## Methods
 
-### `Controls.AddButton`
+### `Controls.AddButton(caption, left, top)`
 - **Description:** Adds a button to the `GraphicsWindow` at the specified position (`left`, `top`) and returns the name of the button.
 - **Parameters:**
   - `caption`: The text displayed on the button.
@@ -29,7 +29,7 @@ It also manages error handling through the `LastError` property, which stores th
 - **Returns:** The name of the button (e.g., `"Button1"`), or `null` if an error occurred.
 - **Example:** `Controls.AddButton("Submit", 100, 200)`
 
-### `Controls.AddTextBox`
+### `Controls.AddTextBox(left, top)`
 - **Description:** Adds a single-line text box to the `GraphicsWindow` at the specified position (`left`, `top`) and returns the name of the text box.
 - **Parameters:**
   - `left`: The horizontal position of the text box.
@@ -37,7 +37,7 @@ It also manages error handling through the `LastError` property, which stores th
 - **Returns:** The name of the text box (e.g., `"TextBox1"`), or `null` if an error occurred.
 - **Example:** `Controls.AddTextBox(100, 200)`
 
-### `Controls.AddMultiLineTextBox`
+### `Controls.AddMultiLineTextBox(left, top)`
 - **Description:** Adds a multi-line text box to the `GraphicsWindow` at the specified position (`left`, `top`) with default size, and returns the name of the text box.
 - **Parameters:**
   - `left`: The horizontal position of the text box.
@@ -45,7 +45,7 @@ It also manages error handling through the `LastError` property, which stores th
 - **Returns:** The name of the text box (e.g., `"MultiLineTextBox1"`), or `null` if an error occurred.
 - **Example:** `Controls.AddMultiLineTextBox(100, 200)`
 
-### `Controls.AddMultiLineTextBoxWithSize`
+### `Controls.AddMultiLineTextBoxWithSize(left, top, width, height)`
 - **Description:** Adds a multi-line text box to the `GraphicsWindow` at the specified position with a custom size, and returns the name of the text box.
 - **Parameters:**
   - `left`: The horizontal position of the text box.
@@ -55,14 +55,14 @@ It also manages error handling through the `LastError` property, which stores th
 - **Returns:** The name of the text box, or `null` if an error occurred.
 - **Example:** `Controls.AddMultiLineTextBoxWithSize(100, 200, 300, 150)`
 
-### `Controls.GetTextBoxText`
+### `Controls.GetTextBoxText(textBoxName)`
 - **Description:** Returns the text from the specified text box.
 - **Parameters:**
   - `textBoxName`: The name of the text box to retrieve text from.
 - **Returns:** The text in the text box, or `null` if the text box was not found.
 - **Example:** `Controls.GetTextBoxText("TextBox1")`
 
-### `Controls.SetTextBoxText`
+### `Controls.SetTextBoxText(textBoxName, text)`
 - **Description:** Sets the text in the specified text box.
 - **Parameters:**
   - `textBoxName`: The name of the text box.
@@ -70,7 +70,7 @@ It also manages error handling through the `LastError` property, which stores th
 - **Returns:** `true` if successful, `false` if the text box was not found or an error occurred.
 - **Example:** `Controls.SetTextBoxText("TextBox1", "Hello World!")`
 
-### `Controls.Move`
+### `Controls.Move(controlName, x, y)`
 - **Description:** Moves the specified control to the given coordinates (`x`, `y`).
 - **Parameters:**
   - `controlName`: The name of the control to move.
@@ -79,7 +79,7 @@ It also manages error handling through the `LastError` property, which stores th
 - **Returns:** `true` if the control was successfully moved, `false` if the control was not found or an error occurred.
 - **Example:** `Controls.Move("Button1", 150, 250)`
 
-### `Controls.SetSize`
+### `Controls.SetSize(controlName, width, height)`
 - **Description:** Sets the size of the specified control.
 - **Parameters:**
   - `controlName`: The name of the control.
@@ -88,7 +88,7 @@ It also manages error handling through the `LastError` property, which stores th
 - **Returns:** `true` if the control size was successfully set, `false` if the control was not found or an error occurred.
 - **Example:** `Controls.SetSize("Button1", 100, 50)`
 
-### `Controls.RemoveControl`
+### `Controls.RemoveControl(controlName)`
 - **Description:** Removes the specified control from the `GraphicsWindow`.
 - **Parameters:**
   - `controlName`: The name of the control to remove.
