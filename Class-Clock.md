@@ -1,30 +1,61 @@
-# Description:
-
-The `Desktop` class provides functionality to retrieve the dimensions of the primary screen (desktop) and change the desktop wallpaper. The class utilizes Windows API (`SystemParametersInfo` from `user32.dll`) to set the wallpaper.
-
-It also provides error handling through the `LastError` property, which captures the most recent error message, if any operation fails.
-
 ## Properties
 
-### `Desktop.Width`
-- **Description:** Returns the width of the primary screen (desktop) in pixels.
-- **Example:** `1920`
-
-### `Desktop.Height`
-- **Description:** Returns the height of the primary screen (desktop) in pixels.
-- **Example:** `1080`
-
-### `Desktop.LastError`
+### `Controls.LastError`
 - **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
-- **Example:** `"2024-10-16 14:30:00: Failed to set wallpaper. Win32 Error Code: 87 - The parameter is incorrect."`
+- **Example:** `"2024-10-16 14:30:00: Graphics window is not initialized."`
 
-## Methods
+### `Clock.Time`
+- **Description:** Returns the current system time as a string in `HH:mm:ss` format.
+- **Example:** `"14:30:45"`
 
-### `Desktop.SetWallpaper(fileOrUlr)`
-- **Description:** Sets the desktop wallpaper to the specified file path or URL.
-- **Parameters:**
-  - `fileOrUrl`: The file path or URL of the image to set as wallpaper.
-- **Returns:** `true` if successful, `false` if an error occurred.
-- **On Error:** If the operation fails, `LastError` will contain the reason.
+### `Clock.Date`
+- **Description:** Returns the current system date as a string in `yyyy-MM-dd` format.
+- **Example:** `"2024-10-10"`
 
-[Top](#description)
+### `Clock.Year`
+- **Description:** Returns the current system year as an integer.
+- **Example:** `2024`
+
+### `Clock.Month`
+- **Description:** Returns the current system month as an integer.
+- **Example:** `10`
+
+### `Clock.Day`
+- **Description:** Returns the current day of the month as an integer.
+- **Example:** `16`
+
+### `Clock.WeekDay`
+- **Description:** Returns the current day of the week as a string.
+- **Example:** `"Wednesday"`
+
+### `Clock.Hour`
+- **Description:** Returns the current system hour as an integer.
+- **Example:** `14`
+
+### `Clock.Minute`
+- **Description:** Returns the current system minute as an integer.
+- **Example:** `30`
+
+### `Clock.Second`
+- **Description:** Returns the current system second as an integer.
+- **Example:** `45`
+
+### `Clock.Millisecond`
+- **Description:** Returns the current system millisecond as an integer.
+- **Example:** `123`
+
+### `Clock.ElapsedMillisecondsAfterStart`
+- **Description:** Returns the number of milliseconds that have elapsed since the program started.
+- **Example:** `5000`
+- **On Error:** Returns -1. See Clock.LastError for mode detailed error message.
+
+### `Clock.ElapsedMilliseconds`
+- **Description:** Returns the number of milliseconds that have elapsed since January 1, 2024 (UTC).
+- **Example:** `2000000000`
+- **On Error:** Returns -1. See Clock.LastError for mode detailed error message.
+
+### `Clock.LastError`
+- **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
+- **Example:** `"2024-10-16 14:30:00: Example error message"` 
+
+[Top](#clock-class)
