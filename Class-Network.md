@@ -1,49 +1,26 @@
-## Description:
-Provides methods to perform network operations, such as downloading files and retrieving web page contents.
+# Description
 
-## Example codes:
-* [SmallBasicOE](#example-code-in-smallbasicoe)
-* [C#](#example-code-in-c)
+The `Network` class provides methods to perform network operations, such as downloading files and retrieving web page contents. It also includes error handling via the `LastError` property, which stores the most recent error message if an operation fails.
 
-## Methods:
+## Properties
 
-* `Network.DownloadFile(fileName, url)`
-* Downloads a file from the specified URL and saves it to the provided file path.
-* Returns the path to the saved file, or an empty string if the download fails
+### `Network.LastError`
+- **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
+- **Example:** `"2024-10-16 14:30:00: Unable to download file: Network error."`
 
-***
+## Methods
 
-* `Network.GetWebPageContents(url)`
-* Retrieves the contents of a web page as a string.
-* Returns the contents of the web page as a string, or an empty string if the request fails.
+### `Network.DownloadFile(fileName, url)`
+- **Description:** Downloads a file from the specified URL and saves it to the provided file path.
+- **Parameters:**
+  - `fileName`: The path where the downloaded file will be saved.
+  - `url`: The URL of the file to download.
+- **Returns:** The path to the saved file as a string, or `null` if the download fails.
 
-***
-
-[Top](#description)
-
-## Example code in SmallBasicOE:
-```basic
-Console.WriteLine(Network.GetWebPageContents("http://example.com"))
-Network.DownloadFile("temp.svg", "https://huggingface.co/front/assets/huggingface_logo-noborder.svg")
-```
-[Top](#description)
-
-## Example code in C#:
-```csharp
-namespace SmallBasicOpenEditionDll
-{
-    class Program2
-    {
-        static void Main(string[] args)
-        {
-            string content = Network.GetWebPageContents("http://example.com");
-            Console.WriteLine(content);
-
-            string fileName = "temp.txt";
-            Network.DownloadFile(fileName, "https://huggingface.co/front/assets/huggingface_logo-noborder.svg");
-        }
-    }
-}
-```
+### `Network.GetWebPageContents(url)`
+- **Description:** Retrieves the contents of a web page as a string.
+- **Parameters:**
+  - `url`: The URL of the web page to retrieve.
+- **Returns:** The contents of the web page as a string, or `null` if the request fails.
 
 [Top](#description)
