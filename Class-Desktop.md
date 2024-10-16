@@ -20,7 +20,7 @@ It also manages error handling through the `LastError` property, which stores th
 
 ## Methods
 
-### `Desktop.SetWallpaper`
+### `Desktop.SetWallpaper(fileOrUrl)`
 - **Description:** Sets the desktop wallpaper to the specified file path or URL.
 - **Parameters:**
   - `fileOrUrl`: The file path or URL of the image to set as wallpaper.
