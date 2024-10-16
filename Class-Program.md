@@ -1,72 +1,38 @@
-## Description:
-Provides methods and properties related to the execution of the program, including command-line argument handling delays, and termination.
+# Description:
 
-## Example codes:
-* [SmallBasicOE](#example-code-in-smallbasicoe)
-* [C#](#example-code-in-c)
+The `Program` class provides methods and properties related to the execution of the program, including handling command-line arguments, introducing delays, and terminating the program. It also includes error handling via the `LastError` property, which stores the most recent error message if an operation fails.
 
-## Methods:
+## Properties
 
-* `Program.ArgumentCount`
-* Gets the number of command-line arguments passed to the program (excluding the program name).
+### `Program.LastError`
+- **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
+- **Example:** `"2024-10-16 14:30:00: Invalid argument index."`
 
-***
+### `Program.ArgumentCount`
+- **Description:** Returns the number of command-line arguments passed to the program (excluding the program name).
 
-* `Program.Directory`
-* Gets the directory where the program is being executed.
+### `Program.Directory`
+- **Description:** Returns the directory where the program is being executed.
 
-***
+## Methods
 
-* `Program.Delay(milliSeconds)`
-* Delays the program execution for the specified number of milliseconds.
-* Unlike `Program.Sleep(seconds)`, Delay can't be interrupted
+### `Program.Delay(milliSeconds)`
+- **Description:** Delays the program execution for the specified number of milliseconds.
+- **Parameters:**
+  - `milliSeconds`: The number of milliseconds to delay the program.
 
-***
+### `Program.Sleep(seconds)`
+- **Description:** Pauses the program execution for the specified number of seconds. The sleep can be interrupted by a key press.
+- **Parameters:**
+  - `seconds`: The number of seconds to sleep.
 
-* `Program.End()`
-* Ends the program execution immediately.
+### `Program.End()`
+- **Description:** Ends the program execution immediately.
 
-***
+### `Program.GetArgument(index)`
+- **Description:** Retrieves the command-line argument at the specified index (0-based).
+- **Parameters:**
+  - `index`: The index of the command-line argument to retrieve.
+- **Returns:** The command-line argument as a string, or `null` if the index is invalid.
 
-* `Program.GetArgument(index)`
-* Retrieves the command-line argument at the specified index.
-
-***
-
-* `Program.Sleep(seconds)`
-* Delays the program execution for the specified number of milliseconds.
-* Unlike `Program.Delay(milliSeconds)`, Sleep can be interrupted
-
-[Top](#description)
-
-## Example code in SmallBasicOE:
-```basic
-Program.Delay(3000) '  Waits 3 seconds even if key is pressed.
-Program.Sleep(3) '  Waits 3 seconds, but can be interrupted by keypress.
-TextWindow.WriteLine(Program.ArgumentCount) '  Writes the amount of parameters program received.
-TextWindow.WriteLine(Program.Directory) ' Writes the program directory path.
-TextWindow.WriteLine(Program.GetArgument(1)) '  Writes first argument, if received.
-Program.End() '  Closes the program
-```
-[Top](#description)
-
-## Example code in C#:
-```csharp
-namespace SmallBasicOpenEditionDll
-{
-    class Program2
-    {
-        static void Main()
-        {
-            Program.Delay(3000); // Waits 3 seconds even if key is pressed.
-            Program.Sleep(3); // Waits 3 seconds, but can be interrupted by keypress.
-            TextWindow.WriteLine(Program.ArgumentCount); // Writes the amount of parameters program received.
-            TextWindow.WriteLine(Program.Directory);  // Writes the program directory path.
-            TextWindow.WriteLine(Program.GetArgument(1)); // Writes first argument, if received.
-            Program.End(); // Closes the program
-        }
-    }
-}
-```
-
-[Top](#description)
+[Top](#desktop)
