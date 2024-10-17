@@ -14,7 +14,9 @@ The interpreter will be a separate project, and right now I'm focusing on finali
 
 When compiled, **SmallBasicOpenEditionDll.dll** includes all its dependencies, making it a so-called "single file" compilation.
 
-Once I finish fixing the remaining minor bugs and improve the documentation, I will release the compiled version of the library. Until then, you can download the source code from here as a Visual Studio project. _If you download source to compile it, make sure to check the paths in the `.csproj` file to ensure that the necessary files are correctly referenced on your machine._
+Once I finish fixing the remaining minor bugs and improve the documentation, I will release the compiled version of the library. Until then, you can download the source code from here as a Visual Studio project. 
+
+**_If you download source to compile it, make sure to check the paths in the `.csproj` file to ensure that the necessary files are correctly referenced on your machine._**
 
 _- Krisu_
 
