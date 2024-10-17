@@ -94,4 +94,4 @@ On this page you can find a list of the categories in use in alphabetical order.
 * Provides functionality for creating and controlling a timer, including setting intervals, pausing, and resuming the timer.
 
 ***
-[Top](description)
+[Top](#description)
