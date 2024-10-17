@@ -47,11 +47,9 @@
 ### `Clock.ElapsedMillisecondsAfterStart`
 - **Description:** Returns the number of milliseconds that have elapsed since the program started.
 - **Example:** `5000`
-- **On Error:** Returns -1. See Clock.LastError for mode detailed error message.
 
 ### `Clock.ElapsedMilliseconds`
 - **Description:** Returns the number of milliseconds that have elapsed since January 1, 2024 (UTC).
 - **Example:** `2000000000`
-- **On Error:** Returns -1. See Clock.LastError for mode detailed error message.
 
 [Top](#clock-class)
