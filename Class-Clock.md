@@ -1,3 +1,6 @@
+## Description:
+The Clock class provides access to the system's date and time, offering properties to retrieve current time, date, and related information in different formats.
+
 ## Properties
 
 ### `Clock.LastError`
@@ -52,4 +55,4 @@
 - **Description:** Returns the number of milliseconds that have elapsed since January 1, 2024 (UTC).
 - **Example:** `2000000000`
 
-[Top](#clock-class)
+[Top](#description)
