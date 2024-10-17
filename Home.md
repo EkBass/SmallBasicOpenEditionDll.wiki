@@ -1,38 +1,21 @@
-Welcome to the SmallBasicOpenEditionDll wiki!
+**Welcome to the SmallBasicOpenEditionDll Wiki!**
 
-**SmallBasicOpenEditionDll** is part of a project called **SmallBasic Open Edition**.
+SmallBasicOpenEditionDll is part of the broader SmallBasic Open Edition project.
 
-The purpose of the project is to create an interpreter/compiler capable of translating code written for [Microsoft SmallBasic](https://smallbasic-publicwebsite.azurewebsites.net/) into C#. The translated C# code is then compiled into an executable using a C# compiler.
+The goal of this project is to develop an interpreter/compiler capable of translating code written in [Microsoft SmallBasic](https://smallbasic-publicwebsite.azurewebsites.net/) into C#. Once translated, the C# code is compiled into an executable using a C# compiler.
 
-**SmallBasicOpenEditionDll.dll** aims to replicate the classes and methods of the original `smallbasic.dll` library that comes with SmallBasic. This helps the interpreter by simplifying the process of translating SmallBasic code into C#.
+**SmallBasicOpenEditionDll.dll** replicates the classes and methods of the original `smallbasic.dll` library included with Microsoft SmallBasic. This makes it easier for the interpreter to convert SmallBasic code into C#.
 
-Achieving 100% compatibility is unlikely, but I expect to get very close to it.
+While achieving 100% compatibility is unlikely, I aim to get as close as possible.
 
-**SmallBasicOpenEditionDll.dll** is currently fully functional for use in C# programs, but it does not, on its own, process SmallBasic code.
+Currently, **SmallBasicOpenEditionDll.dll** is fully functional for use in C# programs. However, it does not process SmallBasic code on its own—that will be handled by the interpreter, which is a separate project. Though there have already been successful proof-of-concept tests for the interpreter, it's still in a rather early, chaotic state. My current focus is on completing this library before shifting my attention to the interpreter and the necessary installation program.
 
-The interpreter will be a separate project, and right now I'm focusing on finalizing this library. There have already been successful "proof of concept" tests for the interpreter, but it's still in a rather chaotic state. I want to finish this library first and then focus on the interpreter and the necessary installation program.
+When compiled, **SmallBasicOpenEditionDll.dll** includes all of its dependencies, creating a "single file" compilation.
 
-When compiled, **SmallBasicOpenEditionDll.dll** includes all its dependencies, making it a so-called "single file" compilation.
+Once I resolve the remaining minor bugs and improve the documentation, I will release the compiled version of the library. Until then, you can download the source code as a Visual Studio project from here.
 
-Once I finish fixing the remaining minor bugs and improve the documentation, I will release the compiled version of the library. Until then, you can download the source code from here as a Visual Studio project. 
+If you download the source to compile it yourself, please check the paths in the [`.csproj`](https://github.com/EkBass/SmallBasicOpenEditionDll/blob/master/SmallBasicOpenEditionDll.csproj) file to ensure that all necessary files are correctly referenced on your machine.
 
-**_If you download source to compile it, make sure to check the paths in the `.csproj` file to ensure that the necessary files are correctly referenced on your machine._**
+- Krisu
 
-_- Krisu_
-
-string.join("krisu", ".virtanen", "@gmai", "l.com")
-
-## Project details:
-
-`Project Sdk="Microsoft.NET.Sdk"`
-`TargetFramework=net8.0-windows8.0<`
-`OutputType=Library`
-`UseWPF=true`
-`UseWindowsForms=true`
-`LangVersion=12.0`
-`PublishSingleFile=true`
-`SelfContained=false`
-`IncludeAllContentForSelfExtract=true`
-`TrimUnusedDependencies=true`
-`SupportedOSPlatformVersion=8.0`
-`Nullable=enable`
+`string.Join("krisu", ".virtanen", "@gmai", "l.com")`
