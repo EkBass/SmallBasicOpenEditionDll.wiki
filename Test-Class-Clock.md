@@ -1,3 +1,5 @@
+# Code
+
 ```csharp
 /*
  * Test program for class Clock.
@@ -33,4 +35,23 @@ class TestProgram
         TextWindow.WriteLine("Test ended. Have a good day.");
     }
 }
+```
+
+# Result:
+
+```text
+Current time: 00.25.14
+Current date: 2024-10-18
+Current year: 2024
+Current month: 10
+Current day: 18
+Current weekday: Friday
+Current hour: 0
+Current minute: 25
+Current second: 14
+Current millisecond: 394
+Milliseconds passed since 2024: 25133114394
+LastErros should be null:
+Milliseconds since program started: 1092
+Test ended. Have a good day.
 ```
