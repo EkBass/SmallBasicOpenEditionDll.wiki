@@ -4,12 +4,12 @@ On this page you can find a list of the categories in use in alphabetical order.
 
 ***
 
-* [Class Clock](#class-clock)
+* [Class Clock](class-clock)
 * The Clock class provides access to the system's date and time, offering properties to retrieve current time, date, and related information in different formats.
 
 ***
 
-* [Class Controls](#class-clock)
+* [Class Controls](#class-controls)
 * The Controls class provides functionality to create and manage elements (buttons and textboxes) within a GraphicsWindow. 
 * It internally stores the created controls in a dictionary (controlList), using their unique names as keys. 
 * When adding a control, the class only returns the name of the control to external code, not the actual control object.
