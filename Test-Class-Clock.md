@@ -57,3 +57,5 @@ Milliseconds since program started: System.Func`1[System.Int64]
 LastError should be null:
 Test ended. Have a good day.
 ```
+
+[Top](#code)
