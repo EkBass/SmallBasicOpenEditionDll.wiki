@@ -18,5 +18,10 @@
 
 ***
 
-* [ClassMath](test-class-math)
+* [Class Math](test-class-math)
 * Short test code in C# to test class Math.
+
+***
+
+* [Class Mouse](test-class-mouse)
+* Short test code in C# to test class Mouse.
