@@ -13,6 +13,24 @@
   <TrimUnusedDependencies>true</TrimUnusedDependencies>
   <SupportedOSPlatformVersion>8.0</SupportedOSPlatformVersion>
   <Nullable>enable</Nullable>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms">
+
+                                <!-- Specify the exact path! -->
+      <HintPath>PATH_TO "System.Windows.Forms.dll"</HintPath>
+      
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="System.Drawing">
+
+                                  <!-- Specify the exact path -->
+      <HintPath>PATH_TO "System.Drawing.dll"</HintPath>
+
+    </Reference>
+    <!-- Add System.Net.Http for HttpClient support -->
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
+  </ItemGroup>
 </Project>
 ```
 **Usings:**
