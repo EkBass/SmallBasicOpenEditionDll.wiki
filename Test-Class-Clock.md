@@ -21,7 +21,7 @@ class TestProgram
     {
         TextWindow.WriteLine("Current time: " + Clock.Time);
         TextWindow.WriteLine("Current date: " + Clock.Date);
-        TextWindow.WriteLine("Current year: " +Clock.Year);
+        TextWindow.WriteLine("Current year: " + Clock.Year);
         TextWindow.WriteLine("Current month: " + Clock.Month);
         TextWindow.WriteLine("Current day: " + Clock.Day);
         TextWindow.WriteLine("Current weekday: " + Clock.WeekDay);
@@ -32,6 +32,7 @@ class TestProgram
         TextWindow.WriteLine("Milliseconds passed since 2024: " + Clock.ElapsedMilliseconds);
         TextWindow.WriteLine("LastErros should be null: " + Clock.LastError);
         TextWindow.WriteLine("Milliseconds since program started: " + Clock.ElapsedMillisecondsAfterStart);
+        TextWindow.WriteLine("LastError should be null: " + Clock.LastError);
         TextWindow.WriteLine("Test ended. Have a good day.");
     }
 }
@@ -40,18 +41,19 @@ class TestProgram
 # Result:
 
 ```text
-Current time: 00.25.14
+Current time: 13.01.41
 Current date: 2024-10-18
 Current year: 2024
 Current month: 10
 Current day: 18
 Current weekday: Friday
-Current hour: 0
-Current minute: 25
-Current second: 14
-Current millisecond: 394
-Milliseconds passed since 2024: 25133114394
+Current hour: 13
+Current minute: 1
+Current second: 41
+Current millisecond: 529
+Milliseconds passed since 2024: System.Func`1[System.Int64]
 LastErros should be null:
-Milliseconds since program started: 1092
+Milliseconds since program started: System.Func`1[System.Int64]
+LastError should be null:
 Test ended. Have a good day.
 ```
