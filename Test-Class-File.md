@@ -2,7 +2,7 @@
 
 ```csharp
 /*
- * Test program for class Desktop
+ * Test program for class File
  */
 
 namespace SmallBasicOpenEditionDll
