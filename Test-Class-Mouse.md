@@ -65,3 +65,5 @@ Mouse cursor is now hidden.
 Showing mouse cursor...
 Mouse cursor is now visible.
 ```
+
+[Top](#code)
