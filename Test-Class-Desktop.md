@@ -34,7 +34,7 @@ class TestProgram
 }
 ```
 
-```batch
+```text
 Desktop.Width: 2048
 Desktop.Height: 1080
 Background image changed succesfully.
