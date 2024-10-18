@@ -1,6 +1,6 @@
 ```csharp
 /*
- * Test program for class Clock.
+ * Test program for class Desktop.
  * 
  * Beside of 'using SmallBasicOpenEditionDll' it would be possible to do it like:
  * 
