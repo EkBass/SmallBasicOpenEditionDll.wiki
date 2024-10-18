@@ -12,3 +12,6 @@
 * Short test code in C# to test class File.
 
 ***
+
+* [Class ImageList](test-class-imagelist)
+* Short test code in C# to test class ImageList.
