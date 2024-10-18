@@ -7,3 +7,8 @@
 * Short test code in C# to test class Desktop.
 
 ***
+
+* [Class File](test-class-file)
+* Short test code in C# to test class File.
+
+***
