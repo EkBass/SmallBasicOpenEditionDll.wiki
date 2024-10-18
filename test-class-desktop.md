@@ -20,7 +20,7 @@ class TestProgram
         TextWindow.WriteLine("Desktop.Width: " + Desktop.Width);
         TextWindow.WriteLine("Desktop.Height: " + Desktop.Height);
 
-        if(Desktop.SetWallpaper("C:\\Users\\ekvir\\Downloads\\desktop.jpg"))
+        if(Desktop.SetWallpaper(PATH_OR ULR_TO_IMAGE))
         {
             TextWindow.WriteLine("Background image changed succesfully.");
         
