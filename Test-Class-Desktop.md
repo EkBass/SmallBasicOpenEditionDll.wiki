@@ -1,3 +1,5 @@
+# Code:
+
 ```csharp
 /*
  * Test program for class Desktop.
@@ -33,6 +35,7 @@ class TestProgram
     }
 }
 ```
+# Result:
 
 ```text
 Desktop.Width: 2048
@@ -41,3 +44,5 @@ Background image changed succesfully.
 LastError should be null:
 Test ended. Have a good day.
 ```
+
+[Top](#code)
