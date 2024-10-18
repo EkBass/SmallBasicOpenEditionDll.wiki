@@ -4,7 +4,7 @@
 /*
  * Test program for class Clock.
  * krisu.virtanen@gmail.com 2
- * Beside of using 'namespace SmallBasicOpenEditionDll' it would be possible to do it like:
+ * Beside of 'using SmallBasicOpenEditionDll' it would be possible to do it like:
  * 
  * [code]
  * namespace SmallBasicOpenEditionDll
