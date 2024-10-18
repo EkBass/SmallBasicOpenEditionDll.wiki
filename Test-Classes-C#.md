@@ -15,3 +15,8 @@
 
 * [Class ImageList](test-class-imagelist)
 * Short test code in C# to test class ImageList.
+
+***
+
+* [ClassMath](test-class-math)
+* Short test code in C# to test class Math.
