@@ -25,3 +25,9 @@
 
 * [Class Mouse](test-class-mouse)
 * Short test code in C# to test class Mouse.
+
+***
+
+* [Class Network](test-class-network)
+* Short test code in C# to test class Network.
+
