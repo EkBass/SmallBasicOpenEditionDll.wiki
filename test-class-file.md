@@ -68,16 +68,16 @@ namespace SmallBasicOpenEditionDll
 }
 ```
 
-```batch
-Write file: True, Error: 2024-10-18 11.03.55:
+```text
+Write file: True, Error:
 Read contents:
 This is a test file.
-It has multiple lines., Error: 2024-10-18 11.03.55:
-Read first line: This is a test file., Error: 2024-10-18 11.03.55:
-Write line: True, Error: 2024-10-18 11.03.55:
-Insert line: True, Error: 2024-10-18 11.03.55:
-Append contents: True, Error: 2024-10-18 11.03.55:
-Copy file: True, Error: 2024-10-18 11.03.55:
+It has multiple lines., Error:
+Read first line: This is a test file., Error:
+Write line: True, Error:
+Insert line: True, Error:
+Append contents: True, Error:
+Copy file: True, Error:
 Files in directory:
 c:\.GamingRoot
 c:\appverifUI.dll
@@ -86,10 +86,10 @@ c:\hiberfil.sys
 c:\pagefile.sys
 c:\Setup.log
 c:\swapfile.sys
-c:\vfcompat.dll, Error: 2024-10-18 11.03.55:
-Delete file: True, Error: 2024-10-18 11.03.55:
-Create directory: True, Error: 2024-10-18 11.03.55:
+c:\vfcompat.dll, Error:
+Delete file: True, Error:
+Create directory: True, Error:
 Directories in directory:
-testdir\subdir, Error: 2024-10-18 11.03.55:
-Delete directory: True, Error: 2024-10-18 11.03.55:
+testdir\subdir, Error:
+Delete directory: True, Error:
 ```
