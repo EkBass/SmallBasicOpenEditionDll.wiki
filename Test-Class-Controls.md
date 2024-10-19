@@ -66,9 +66,6 @@ namespace SmallBasicOpenEditionDll
             Controls.SetSize(multiLineTextBox2, 300, 150);
             Console.WriteLine($"Resized '{multiLineTextBox2}' to 300x150");
 
-            // Demonstrate removing a control (remove button1 after 3 seconds)
-            Program.Sleep(3);
-
             Application.Run(); // Keep the window open
         }
     }
