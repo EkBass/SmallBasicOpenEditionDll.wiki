@@ -36,3 +36,8 @@
 * [Class Program](test-class-program)
 * Short test code in C# to test class Program.
 
+***
+
+* [Class Queue](test-class-queue)
+* Short test code in C# to test class Queue.
+
