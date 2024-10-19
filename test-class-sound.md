@@ -5,9 +5,6 @@
  * Test program for class Sound.
  */
 
-using System;
-using System.Security.Policy;
-
 namespace SmallBasicOpenEditionDll
 {
 
