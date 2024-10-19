@@ -46,3 +46,8 @@
 * [Class Sound](test-class-sound)
 * Short test code in C# to test class Sound.
 
+***
+
+* [Class Stack](test-class-stack)
+* Short test code in C# to test class Stack.
+
