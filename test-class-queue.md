@@ -17,13 +17,16 @@ namespace SmallBasicOpenEditionDll
         {
             const string myQue = "myQue";
 
+            // Let's add some values to que.
             Queue.EnqueueValue(myQue, "First");
             Queue.EnqueueValue(myQue, "Second");
             Queue.EnqueueValue(myQue, "Third");
             Queue.EnqueueValue(myQue, "Fourth");
 
+            // Count them
             TextWindow.WriteLine(myQue + " should now have a 4 values: " + Queue.GetCount(myQue));
 
+            // Loop them out
             while(Queue.GetCount(myQue) > 0)
             {
                 TextWindow.WriteLine("Value of current que is: " + Queue.DequeueValue(myQue));
