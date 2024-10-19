@@ -29,4 +29,10 @@ The `Queue` class provides methods to create and manage multiple queues, each id
   - `queueName`: The name of the queue to dequeue the value from.
 - **Returns:** The value dequeued from the front of the queue, or `null` if the queue is empty or does not exist.
 
+### `Queue.Remove(queueName)`
+- **Description:** Removes queue with name passed as parameter.
+- **Parameters:**
+  - `queueName`: The name of the queue to remove.
+- **Returns:** true if queue removed succesfully, false if not.
+
 [Top](#desktop)
