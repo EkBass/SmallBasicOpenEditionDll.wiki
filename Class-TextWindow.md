@@ -55,7 +55,7 @@ The `TextWindow` class provides methods and properties for interacting with the 
 
 ### `TextWindow.ReadNumber()`
 - **Description:** Reads a number from the console window.
-- **Returns:** The number input from the console, or `false` if the input is not a valid number.
+- **Returns:** The number input from the console, or `null` if the input is not a valid number.
 
 ### `TextWindow.WriteLine(data)`
 - **Description:** Writes data to the console window, followed by a new line.
