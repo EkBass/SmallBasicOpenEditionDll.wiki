@@ -2,7 +2,7 @@
 
 ```csharp
 /*
- * Test program for class Timer.
+ * Test program for class GraphicsWindow.
  */
 
 namespace SmallBasicOpenEditionDll
