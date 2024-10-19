@@ -29,4 +29,10 @@ The `Stack` class provides methods to create and manage multiple stacks, each id
   - `stackName`: The name of the stack to pop the value from.
 - **Returns:** The value popped from the top of the stack, or `null` if the stack is empty or does not exist.
 
+### `Stack.Remove(stackName)`
+- **Description:** Removes stack with name passed as parameter.
+- **Parameters:**
+  - `stackName`: The name of the stack to remove.
+- **Returns:** true if stack removed succesfully, false if not.
+
 [Top](#description)
