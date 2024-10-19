@@ -27,7 +27,7 @@ On this page you can find a list of the categories in use in alphabetical order.
 
 ***
 
-* [Class GraphicsWindow](class-graphicswindows)
+* [Class GraphicsWindow](class-graphicswindow)
 * GraphicsWindow provides functionality for creating, customizing, and managing a graphical window.
 * The window's properties, such as background color, dimensions, and resizability, can be controlled through various methods and properties.
 
