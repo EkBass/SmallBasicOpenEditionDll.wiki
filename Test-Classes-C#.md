@@ -61,3 +61,8 @@
 * [Class TextWindow](test-class-textwindow)
 * Short test code in C# to test class TextWindow.
 
+***
+
+* [Class Timer](test-class-timer)
+* Short test code in C# to test class Timer.
+
