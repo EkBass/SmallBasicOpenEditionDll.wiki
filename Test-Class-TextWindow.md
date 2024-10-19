@@ -2,7 +2,7 @@
 
 ```csharp
 /*
- * Test program for class Text.
+ * Test program for class TextWindow.
  */
 
 namespace SmallBasicOpenEditionDll
