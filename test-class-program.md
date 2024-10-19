@@ -5,8 +5,6 @@
  * Test program for class Program.
  */
 
-using System;
-using System.Security.Policy;
 
 namespace SmallBasicOpenEditionDll
 {
