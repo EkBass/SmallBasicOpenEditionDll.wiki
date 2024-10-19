@@ -13,6 +13,11 @@
 
 ***
 
+* [Class GraphicsWindow](test-class-graphicswindow)
+* Short test code in C# to test class GraphicsWindow.
+
+***
+
 * [Class ImageList](test-class-imagelist)
 * Short test code in C# to test class ImageList.
 
