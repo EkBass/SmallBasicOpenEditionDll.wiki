@@ -57,6 +57,11 @@ Test and example code for classes in C#
 
 ***
 
+* [Class Shapes](test-class-shapes)
+* Short test code in C# to test class Shapes.
+
+***
+
 * [Class Sound](test-class-sound)
 * Short test code in C# to test class Sound.
 
