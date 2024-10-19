@@ -51,3 +51,8 @@
 * [Class Stack](test-class-stack)
 * Short test code in C# to test class Stack.
 
+***
+
+* [Class Text](test-class-text)
+* Short test code in C# to test class Text.
+
