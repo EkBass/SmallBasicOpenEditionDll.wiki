@@ -56,3 +56,8 @@
 * [Class Text](test-class-text)
 * Short test code in C# to test class Text.
 
+***
+
+* [Class TextWindow](test-class-textwindow)
+* Short test code in C# to test class TextWindow.
+
