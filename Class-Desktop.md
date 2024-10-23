@@ -6,10 +6,6 @@ It also manages error handling through the `LastError` property, which stores th
 
 ## Properties
 
-### `Desktop.Width`
-- **Description:** Returns the width of the primary screen (desktop) in pixels.
-- **Example:** `1920`
-
 ### `Desktop.Height`
 - **Description:** Returns the height of the primary screen (desktop) in pixels.
 - **Example:** `1080`
@@ -17,6 +13,10 @@ It also manages error handling through the `LastError` property, which stores th
 ### `Desktop.LastError`
 - **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
 - **Example:** `"2024-10-16 14:30:00: Failed to set wallpaper. Win32 Error Code: 87 - The parameter is incorrect."`
+
+### `Desktop.Width`
+- **Description:** Returns the width of the primary screen (desktop) in pixels.
+- **Example:** `1920`
 
 ## Methods
 
