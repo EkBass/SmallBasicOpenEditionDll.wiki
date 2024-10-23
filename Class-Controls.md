@@ -10,13 +10,14 @@ It also manages error handling through the `LastError` property, which stores th
 - **Description:** Returns the name of the last clicked button, or `null` if no button has been clicked.
 - **Example:** `"Button1"`
 
-### `Controls.LastTypedTextBox`
-- **Description:** Returns the name of the last text box that had text typed into it, or `null` if no text was typed.
-- **Example:** `"TextBox1"`
-
 ### `Controls.LastError`
 - **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
 - **Example:** `"2024-10-16 14:30:00: Graphics window is not initialized."`
+
+
+### `Controls.LastTypedTextBox`
+- **Description:** Returns the name of the last text box that had text typed into it, or `null` if no text was typed.
+- **Example:** `"TextBox1"`
 
 ## Methods
 
