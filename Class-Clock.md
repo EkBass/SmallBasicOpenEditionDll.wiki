@@ -17,7 +17,7 @@ The Clock class provides access to the system's date and time, offering properti
 - **Description:** Get's or set's the time format used with Clock.Time. By default, Clock.Time uses `HH:mm:ss` format.
 - **Example:** Let's ignore seconds.`Clock.TimeFormat = "HH:mm"`
 - **Differences from orig. SB:** Not available at original SB.
-- **More about time and date formats at: https://learn.microsoft.com/en-us/dotnet/standard/base-types/formatting-types
+- **More about time and date formats at:** https://learn.microsoft.com/en-us/dotnet/standard/base-types/formatting-types
 
 ### `Clock.Date`
 - **Description:** Returns the current system date as a string in `yyyy-MM-dd` format  or another format, if set with `Clock.TimeFormat`.
@@ -28,7 +28,7 @@ The Clock class provides access to the system's date and time, offering properti
 - **Description:** Get's or set's the date format used with Clock.Date. By default, Clock.Date uses `yyyy-MM-dd` format.
 - **Example:** Let's ignore date. `Clock.DateFormat = "yyyy-MM"`
 - **Differences from orig. SB:** Not available at original SB.
-- **More about time and date formats at: https://learn.microsoft.com/en-us/dotnet/standard/base-types/formatting-types
+- **More about time and date formats at:** https://learn.microsoft.com/en-us/dotnet/standard/base-types/formatting-types
 
 ### `Clock.Year`
 - **Description:** Returns the current system year as an integer.
