@@ -7,6 +7,7 @@ The `Network` class provides methods to perform network operations, such as down
 ### `Network.LastError`
 - **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
 - **Example:** `"2024-10-16 14:30:00: Unable to download file: Network error."`
+- **Differences from orig. SB:** New feature for SBOE.
 
 ## Methods
 
