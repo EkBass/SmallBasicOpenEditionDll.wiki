@@ -7,7 +7,7 @@ The `TextWindow` class provides methods and properties for interacting with the 
 ### `TextWindow.LastError`
 - **Description:** Stores the last error message, if any operation fails, including a timestamp in `yyyy-MM-dd HH:mm:ss` format.
 - **Example:** `"2024-10-16 14:30:00: Invalid number received."`
-- **Changes from orig. SB:** none.
+- **Changes from orig. SB:** New feature for SBOE.
 
 ### `TextWindow.ForegroundColor`
 - **Description:** Gets or sets the foreground color of the text in the console window.
