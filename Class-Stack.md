@@ -17,7 +17,7 @@ The `Stack` class provides methods to create and manage multiple stacks, each id
   - `stackName`: The name of the stack to push the value onto.
   - `value`: The value to push onto the stack.
 - **Returns:** `true` if the value was successfully pushed, `false` if an error occurred.
-- **Changes from orig. SB:** none.
+- **Changes from orig. SB:** SBOE returns `true` or `false` by succes.
 
 ### `Stack.GetCount(stackName)`
 - **Description:** Returns the number of items in the specified stack.
@@ -31,7 +31,7 @@ The `Stack` class provides methods to create and manage multiple stacks, each id
 - **Parameters:**
   - `stackName`: The name of the stack to pop the value from.
 - **Returns:** The value popped from the top of the stack, or `null` if the stack is empty or does not exist.
-- **Changes from orig. SB:** none.
+- **Changes from orig. SB:** SBOE returns `true` or `false` by succes.
 
 ### `Stack.Remove(stackName)`
 - **Description:** Removes stack with name passed as parameter.
