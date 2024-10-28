@@ -29,6 +29,6 @@ It also manages error handling through the `LastError` property, which stores th
   - `fileOrUrl`: The file path or URL of the image to set as wallpaper.
 - **Returns:** `true` if successful, `false` if an error occurred.
 - **On Error:** If the operation fails, `LastError` will contain the reason.
-- **Differences from orig. SB:** none.
+- **Differences from orig. SB:** Original does not return anything while SBOE works as boolean function, returning `true` or `false`.
 
 [Top](#description)
