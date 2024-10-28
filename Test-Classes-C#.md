@@ -2,6 +2,8 @@
 
 Test and example code for classes in C#
 
+**Note: 28th Oct.2024.** Tests are outdated for current source.
+
 * [Class Clock](test-class-clock)
 * Short test code in C# to test class Clock.
 
