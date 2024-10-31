@@ -6,4 +6,4 @@
 
 [Links](Links)
 
-[Class Tests](https://github.com/EkBass/SmallBasicOpenEditionDll/wiki/Test-Classes-C%23)
+[Examples](Examples)
