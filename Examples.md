@@ -1,4 +1,4 @@
-Here are few SB example programs converted to C# using SmallBasicOpenEditionDll.
+Here are few example programs in C# using SmallBasicOpenEditionDll. Some codes are conversions from SmallBasic example programs.
 
 [fractal.sb](fractal.sb)
 
