@@ -1,4 +1,4 @@
-```basic
+```csharp
 // WhileLoop.sb in C# using SmallBasicOpenEditionDll
 namespace SmallBasicOpenEditionDll.Classes
 {
